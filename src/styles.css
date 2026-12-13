@@ -151,6 +151,12 @@ section {
 .hero {
   padding: 100px 0 90px;
   border-bottom: 1px solid rgba(217, 212, 203, 0.4);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+}
+.hero > .wrap {
+  width: 100%;
 }
 .hero-grid {
   display: grid;
@@ -159,6 +165,10 @@ section {
   align-items: center;
 }
 @media (max-width: 820px) {
+  .hero {
+    min-height: auto;
+    display: block;
+  }
   .hero-grid { grid-template-columns: 1fr; gap: 40px; }
 }
 .hero-eyebrow {
@@ -492,27 +502,12 @@ section {
 .project-result {
   margin-top: auto;
   padding-top: 16px;
-  border-top: 1px dashed #C7D2C7;
+  border-top: 1px solid #C7D2C7;
   font-size: 14px;
   color: #6E8574;
   font-style: italic;
   font-family: 'Cormorant Garamond', 'Songti SC', serif;
   line-height: 1.6;
-}
-.project-source {
-  display: inline-flex;
-  width: fit-content;
-  margin-top: 14px;
-  padding-bottom: 3px;
-  border-bottom: 1px solid #8DA290;
-  color: #4F6756;
-  font-size: 13px;
-  letter-spacing: 0.03em;
-  transition: color 0.2s ease, border-color 0.2s ease;
-}
-.project-source:hover {
-  color: #2F4736;
-  border-color: #2F4736;
 }
 
 /* ---------- Skills ---------- */
