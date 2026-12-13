@@ -20,11 +20,10 @@ onUnmounted(() => window.removeEventListener('scroll', onScroll))
       <a href="#top" class="brand">Wanting <em>·</em> 邓婉婷</a>
       <div class="nav-links">
         <a href="#about">About</a>
-        <a href="#experience" class="hide-sm">Experience</a>
+        <a href="#experience" class="hide-xs">Experience</a>
         <a href="#projects">Projects</a>
-        <a href="#playground" class="hide-sm">AI Projects</a>
         <a href="#skills" class="hide-sm">Skills</a>
-        <a href="#creator" class="hide-sm">Content</a>
+        <a href="#beyond" class="hide-sm">Beyond</a>
         <a href="#contact">Contact</a>
       </div>
     </div>
