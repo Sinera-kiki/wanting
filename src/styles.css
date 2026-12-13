@@ -151,7 +151,7 @@ section {
 .hero {
   padding: 100px 0 90px;
   border-bottom: 1px solid rgba(217, 212, 203, 0.4);
-  min-height: 100vh;
+  min-height: calc(100vh - 74px);
   display: flex;
   align-items: center;
 }
