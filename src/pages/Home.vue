@@ -38,7 +38,6 @@ interface Project {
   context: string
   actions: string[]
   result: string
-  repo?: string
 }
 
 interface SkillCategory {
@@ -118,7 +117,6 @@ const projects: Project[] = [
       '【团伙识别建设】分析黑产账号特征，梳理关联介质并按强弱分级设计建图规则，与算法、数仓合作搭建团伙识别图谱。'
     ],
     result: '各类策略日均拦截 2,000+ 违规账号，新入驻专业号资质造假浓度由 13.37% 降至 1.93%。',
-    repo: 'https://github.com/Sinera-kiki/pro-qual-fraud-eval',
   },
   {
     num: 'Project 03',
@@ -333,7 +331,6 @@ const playgrounds: Playground[] = [
             </ul>
           </div>
           <div class="project-result">{{ p.result }}</div>
-          <a v-if="p.repo" :href="p.repo" target="_blank" rel="noopener" class="project-source">查看 GitHub 源码 ↗</a>
         </article>
       </div>
     </div>
