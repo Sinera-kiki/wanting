@@ -169,7 +169,7 @@ const playgrounds: Playground[] = [
     desc: '围绕“用户为什么愿意持续回访”这一核心命题，设计情感陪伴型 AI 猫产品。通过角色记忆、情绪回应、任务签到、叶子币经济和换装收藏构建长期陪伴闭环；离线探险与自动手帐让 AI 具备独立生活感。独立完成需求定义、交互玩法、Prompt 与记忆机制设计及前后端研发，并上线公网验证真实用户的持续使用反馈。',
     tag: 'AI 产品 0→1 · 情感陪伴 · 记忆机制 · 游戏化养成',
     links: [
-      { label: '在线体验 ↗', href: 'http://154.8.153.135:8000' },
+      { label: '在线体验 ↗', href: 'http://123.57.40.224:8000/' },
       { label: 'GitHub 源码 ↗', href: 'https://github.com/Sinera-kiki/meowlog-ai-companion' },
     ],
     featured: true
@@ -179,7 +179,7 @@ const playgrounds: Playground[] = [
     desc: '针对独居青年“每天想吃什么、食材容易浪费”的问题，设计 AI 周餐规划产品。用户设置餐次、预算和忌口后，系统结合大模型规划与确定性规则引擎生成周餐单、采购清单和换菜方案，并通过库存抵扣、偏好记忆逐步降低重复决策与食材浪费。',
     tag: 'AI 餐单规划 · 个性化推荐 · LLM 编排＋规则引擎 · PWA',
     links: [
-      { label: '在线体验 ↗', href: 'https://sinera-kiki.github.io/wanting-meal-planner/' },
+      { label: '在线体验 ↗', href: 'http://123.57.40.224/' },
       { label: 'GitHub 源码 ↗', href: 'https://github.com/Sinera-kiki/wanting-meal-planner' },
     ],
   },
